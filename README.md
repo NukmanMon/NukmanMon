@@ -2,11 +2,11 @@
   <img src="./assets/godzilla.svg" alt="Animasi Godzilla Atomic Breath" width="100%" />
 </div>
 
-# Halo, saya Nukmann! 👋
+# Halo, saya Nukmann! 
 
 Selamat datang di profil GitHub saya (**@NukmanMon**). Saya sedang membangun dan mengembangkan aplikasi web—berfokus pada antarmuka yang rapi, responsif, dan terhubung ke database cloud secara serverless.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -15,16 +15,16 @@ Selamat datang di profil GitHub saya (**@NukmanMon**). Saya sedang membangun dan
 ![PostgreSQL](https://img.shields.io/badge/Neon_Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-## 🚀 Proyek Unggulan
+##  Proyek Unggulan
 
 | Proyek | Deskripsi | Tech | Tautan |
 | :--- | :--- | :--- | :--- |
 | [**main**](https://github.com/NukmanMon/main) | Aplikasi web perencanaan jadwal bermain & hangout bernuansa formal namun colorful dengan penyimpanan permanen di Neon Postgres. | HTML, CSS, JavaScript, Node.js, Neon Postgres, Vercel | [Live Demo](https://main-nukman2.vercel.app) · [Source](https://github.com/NukmanMon/main) |
 
-## 🌱 Saat Ini
+##  Saat Ini
 
-- 🔭 Mengembangkan aplikasi web full-stack ringan dengan **Vercel Functions** & **Neon Postgres**
-- 💡 Terbuka untuk belajar, masukan, dan kolaborasi proyek web
+-  Mengembangkan aplikasi web full-stack ringan dengan **Vercel Functions** & **Neon Postgres**
+-  Terbuka untuk belajar, masukan, dan kolaborasi proyek web
 
 ## 📫 Kontak
 
