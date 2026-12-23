@@ -26,7 +26,7 @@ Selamat datang di profil GitHub saya (**@NukmanMon**). Saya sedang membangun dan
 -  Mengembangkan aplikasi web full-stack ringan dengan **Vercel Functions** & **Neon Postgres**
 -  Terbuka untuk belajar, masukan, dan kolaborasi proyek web
 
-## 📫 Kontak
+##  Kontak
 
 - GitHub: [@NukmanMon](https://github.com/NukmanMon)
 <!-- Hapus tanda komentar di bawah jika ingin menambahkan kontak lain -->
