@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/godzilla.svg" alt="Animasi Godzilla Atomic Breath" width="100%" />
+</div>
+
 # Halo, saya Nukmann! 👋
 
 Selamat datang di profil GitHub saya (**@NukmanMon**). Saya sedang membangun dan mengembangkan aplikasi web—berfokus pada antarmuka yang rapi, responsif, dan terhubung ke database cloud secara serverless.
