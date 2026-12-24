@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/godzilla.svg" alt="Animasi Godzilla vs King Kong dengan tameng Captain America di kota yang hancur dan terbakar" width="100%" />
+  <img src="./assets/godzilla-vs-kong.svg?v=1" alt="Animasi Godzilla vs King Kong dengan tameng Captain America di kota yang hancur dan terbakar" width="100%" />
 </div>
 
 # Halo, saya Nukmann! 
